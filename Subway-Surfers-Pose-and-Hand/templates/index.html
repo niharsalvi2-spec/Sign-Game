@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gesture Controller</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            color: #333;
+        }
+        img {
+            border: 2px solid #333;
+            max-width: 100%;
+            height: auto;
+        }
+        .instructions {
+            margin-top: 20px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hand Gesture Controller</h1>
+    <img src="{{ url_for('video_feed') }}" alt="Video Feed">
+    <div class="instructions">
+        <h2>Instructions:</h2>
+        <ul>
+            <li><strong>UP:</strong> 1 finger</li>
+            <li><strong>DOWN:</strong> 0 fingers / closed wrist</li>
+            <li><strong>LEFT:</strong> 4 fingers with right hand open</li>
+            <li><strong>RIGHT:</strong> 5 fingers with left hand open</li>
+        </ul>
+        <p>This web app displays the detected gestures in real-time.</p>
+    </div>
+</body>
+</html>
